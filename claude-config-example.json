@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "redash": {
+      "command": "node",
+      "args": ["/absolute/path/to/redash-mcp-server/dist/index.js"],
+      "env": {
+        "REDASH_URL": "http://your-redash-instance.com",
+        "REDASH_API_KEY": "your_api_key_here"
+      }
+    }
+  }
+}
